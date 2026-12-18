@@ -27,32 +27,8 @@ R package for reading and saving BioMXt (`.bmxt`) block-compressed matrix files.
 
 ## 安装
 
-### 从 GitHub 安装（推荐）
-
 ```r
 remotes::install_github("jamaskii/biomxtr")
-```
-
-仓库为公开仓库，无需额外认证即可安装。
-
-依赖系统提供 `zstd`、`lz4`、`zlib` 的开发库（头文件 + 动态库）。`configure` 会优先使用当前激活的 conda/mamba 环境中的 `pkg-config`/前缀，找不到时再通过系统 `pkg-config` 查找，并自动写入 `rpath`。如果 R 运行在 conda/mamba 环境中，请先激活该环境再执行安装，例如：
-
-```bash
-micromamba activate seurat
-Rscript -e 'remotes::install_github("jamaskii/biomxtr")'
-```
-
-### 从本地源码安装（开发时）
-
-```bash
-micromamba activate seurat
-R CMD INSTALL /path/to/biomxtr
-```
-
-或在已激活环境的 R 会话中：
-
-```r
-remotes::install_local("/path/to/biomxtr")
 ```
 
 ## 写入：`save_bmxt()`
