@@ -29,9 +29,24 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
+// cpp_read_bmxt
+Rcpp::List cpp_read_bmxt(std::string path, SEXP rows_sexp, SEXP cols_sexp, bool verbose);
+RcppExport SEXP _biomxtr_cpp_read_bmxt(SEXP pathSEXP, SEXP rows_sexpSEXP, SEXP cols_sexpSEXP, SEXP verboseSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< std::string >::type path(pathSEXP);
+    Rcpp::traits::input_parameter< SEXP >::type rows_sexp(rows_sexpSEXP);
+    Rcpp::traits::input_parameter< SEXP >::type cols_sexp(cols_sexpSEXP);
+    Rcpp::traits::input_parameter< bool >::type verbose(verboseSEXP);
+    rcpp_result_gen = Rcpp::wrap(cpp_read_bmxt(path, rows_sexp, cols_sexp, verbose));
+    return rcpp_result_gen;
+END_RCPP
+}
 
 static const R_CallMethodDef CallEntries[] = {
     {"_biomxtr_cpp_write_bmxt", (DL_FUNC) &_biomxtr_cpp_write_bmxt, 9},
+    {"_biomxtr_cpp_read_bmxt", (DL_FUNC) &_biomxtr_cpp_read_bmxt, 4},
     {NULL, NULL, 0}
 };
 

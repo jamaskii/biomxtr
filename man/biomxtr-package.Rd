@@ -4,9 +4,9 @@
 \name{biomxtr-package}
 \alias{biomxtr}
 \alias{biomxtr-package}
-\title{biomxtr: Save R Data to BioMXt (.bmxt) Files}
+\title{biomxtr: Read and Save R Data in BioMXt (.bmxt) Files}
 \description{
-Provides save_bmxt() to pack data frames, dense matrices, sparse matrices from the Matrix package, and Seurat objects into BioMXt (.bmxt) block-compressed matrix files. Data is streamed block by block into a temporary file and atomically renamed into place.
+Provides save_bmxt() and read_bmxt() to pack data frames, dense matrices, sparse matrices from the Matrix package, and Seurat objects into BioMXt (.bmxt) block-compressed matrix files, and to read files written by save_bmxt(), biomxt-cli, or libbiomxt back into R matrices (optionally selecting rows and columns). Data is streamed block by block into a temporary file and atomically renamed into place when saving.
 }
 \author{
 \strong{Maintainer}: Jamaskii \email{jamaskii@qq.com}

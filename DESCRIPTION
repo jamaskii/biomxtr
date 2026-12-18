@@ -1,12 +1,14 @@
 Package: biomxtr
 Type: Package
-Title: Save R Data to BioMXt (.bmxt) Files
+Title: Read and Save R Data in BioMXt (.bmxt) Files
 Version: 0.1.0
 Authors@R: person("Jamaskii", email = "jamaskii@qq.com", role = c("aut", "cre"))
-Description: Provides save_bmxt() to pack data frames, dense matrices, sparse
-    matrices from the Matrix package, and Seurat objects into BioMXt (.bmxt)
-    block-compressed matrix files. Data is streamed block by block into a
-    temporary file and atomically renamed into place.
+Description: Provides save_bmxt() and read_bmxt() to pack data frames, dense
+    matrices, sparse matrices from the Matrix package, and Seurat objects into
+    BioMXt (.bmxt) block-compressed matrix files, and to read files written by
+    save_bmxt(), biomxt-cli, or libbiomxt back into R matrices (optionally
+    selecting rows and columns). Data is streamed block by block into a
+    temporary file and atomically renamed into place when saving.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.1)

@@ -5,3 +5,7 @@ cpp_write_bmxt <- function(x, row_names_sexp, col_names_sexp, path, dtype, algo,
     .Call(`_biomxtr_cpp_write_bmxt`, x, row_names_sexp, col_names_sexp, path, dtype, algo, block_width, block_height, verbose)
 }
 
+cpp_read_bmxt <- function(path, rows_sexp, cols_sexp, verbose) {
+    .Call(`_biomxtr_cpp_read_bmxt`, path, rows_sexp, cols_sexp, verbose)
+}
+
