@@ -3,3 +3,4 @@
 ^src/Makevars$
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^LICENSE\.md$
