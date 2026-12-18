@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Rproj.user
+src/*.o
+src/*.so
+src/*.dll
+src/Makevars
+*.Rcheck/
+biomxtr_*.tar.gz

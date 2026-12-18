@@ -1,0 +1,25 @@
+Package: biomxtr
+Type: Package
+Title: Save R Data to BioMXt (.bmxt) Files
+Version: 0.1.0
+Authors@R: person("Jamaskii", email = "jamaskii@qq.com", role = c("aut", "cre"))
+Description: Provides save_bmxt() to pack data frames, dense matrices, sparse
+    matrices from the Matrix package, and Seurat objects into BioMXt (.bmxt)
+    block-compressed matrix files. Data is streamed block by block into a
+    temporary file and atomically renamed into place.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    Rcpp,
+    methods
+Suggests:
+    Matrix,
+    Seurat,
+    SeuratObject,
+    testthat (>= 3.0.0)
+LinkingTo:
+    Rcpp
+SystemRequirements: C++17, zstd, lz4, zlib (pkg-config or system libraries)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
